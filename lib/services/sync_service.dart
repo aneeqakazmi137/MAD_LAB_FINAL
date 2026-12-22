@@ -27,6 +27,7 @@ import '../db/app_database.dart';
 ///     for insert with check (user_id = auth.uid());
 ///   create policy "own rows update" on public.arf_records
 ///     for update using (user_id = auth.uid());
+///   grant select, insert, update, delete on public.arf_records to authenticated;
 class SyncService {
   SyncService._();
   static final SyncService instance = SyncService._();
