@@ -1,8 +1,8 @@
 # ARF Health Records App - Flutter Lab Final
 
 Mobile Applications Development - Lab Final
-Student: Syeda Aneeqa Ijaz Kazmi
-GitHub: https://github.com/aneeqakazmi137/MAD_LAB_FINAL
+ Syeda Aneeqa Ijaz Kazmi
+ FA24-BCS-156
 
 ## 1. Introduction
 
