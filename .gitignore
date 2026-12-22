@@ -49,3 +49,7 @@ app.*.map.json
 
 # Submission artifacts
 *.zip
+
+# Local build output
+android/build/
+android/.kotlin/

@@ -142,13 +142,13 @@ create policy "own rows update" on public.arf_records
   for update using (user_id = auth.uid());
 ```
 
-4. In Project Settings > API, copy the Project URL and the anon public key.
+4. In Project Settings > API, copy the Project URL and the publishable (anon public) key.
 5. Put them in `lib/config/supabase_config.dart`:
 
 ```dart
 class SupabaseConfig {
   static const String url = 'https://YOUR-PROJECT.supabase.co';
-  static const String anonKey = 'YOUR-ANON-PUBLIC-KEY';
+  static const String publishableKey = 'YOUR-PUBLISHABLE-KEY';
 }
 ```
 
