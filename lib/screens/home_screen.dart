@@ -112,7 +112,7 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
             const SizedBox(height: 4),
             Text('Pending sync records: $_pending'),
-            Text('Last sync: ${_lastSync ?? 'Never'}'),
+            Text('Last sync: ${_lastSync == null ? 'Never' : AppDatabase.formatTs(_lastSync)}'),
             const SizedBox(height: 12),
             FilledButton.icon(
               onPressed: _syncing ? null : _syncNow,

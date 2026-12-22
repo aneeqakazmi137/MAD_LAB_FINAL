@@ -85,6 +85,15 @@ class AppDatabase {
 
   static String nowIso() => DateTime.now().toIso8601String();
 
+  /// Shows an ISO timestamp in a short local format: YYYY-MM-DD HH:MM.
+  static String formatTs(dynamic value) {
+    if (value == null) return '-';
+    final dt = DateTime.tryParse(value.toString())?.toLocal();
+    if (dt == null) return value.toString();
+    String two(int n) => n.toString().padLeft(2, '0');
+    return '${dt.year}-${two(dt.month)}-${two(dt.day)} ${two(dt.hour)}:${two(dt.minute)}';
+  }
+
   Future<void> _createSchema(Database db) async {
     final batch = db.batch();
 

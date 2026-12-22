@@ -185,7 +185,7 @@ class _RegistrationsScreenState extends State<RegistrationsScreen> {
                       title: Text('Registration #${r['registration_id']} - ${r['site_name'] ?? 'No site'}'),
                       subtitle: Text(
                         'Demographic #${r['demographic_id'] ?? '-'} (${r['gender_name'] ?? 'unknown'})\n'
-                        'Time: ${r['registration_timestamp']}\n'
+                        'Time: ${AppDatabase.formatTs(r['registration_timestamp'])}\n'
                         'Synced: ${r['dirty'] == 0 ? 'Yes' : 'Pending'}',
                       ),
                       isThreeLine: true,
